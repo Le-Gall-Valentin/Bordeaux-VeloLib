@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">TBM</string>
+    <string name="nav_list">Liste</string>
+    <string name="nav_map">Carte</string>
+
+    <string name="home_title">Stations VCub</string>
+    <string name="action_refresh">Rafraichir</string>
+    <string name="action_near_me">Pres de moi</string>
+    <string name="search_station_label">Rechercher une station</string>
+    <string name="action_clear">Effacer</string>
+    <string name="action_retry">Reessayer</string>
+    <string name="loading">Chargement</string>
+    <string name="end_of_list">Fin de la liste</string>
+    <string name="home_empty_message">Aucune station ne correspond a votre recherche.</string>
+    <string name="dashboard_unavailable">Dashboard indisponible: %1$s</string>
+    <string name="stat_stations">Stations</string>
+    <string name="stat_bikes">Velos</string>
+    <string name="stat_favorites">Favoris</string>
+    <string name="stat_free_places">Places libres</string>
+    <string name="stat_active">Actives</string>
+    <string name="stat_unavailable">Indispo</string>
+    <string name="sort_default">Defaut</string>
+    <string name="sort_name_asc">Nom A-Z</string>
+    <string name="sort_bikes_desc">Velos dispo</string>
+    <string name="sort_places_desc">Places dispo</string>
+
+    <string name="station_name_unknown">Station sans nom</string>
+    <string name="station_status_active">Active</string>
+    <string name="station_status_unavailable">Indispo</string>
+    <string name="action_add_favorite">Favori</string>
+    <string name="action_remove_favorite">Retirer fav</string>
+    <string name="station_bikes_count">Velos: %1$d</string>
+    <string name="station_places_count">Places: %1$d</string>
+    <string name="station_commune_unknown">Commune inconnue</string>
+    <string name="distance_meters">%1$d m</string>
+    <string name="distance_kilometers">%1$s km</string>
+
+    <string name="detail_title">Detail station</string>
+    <string name="action_back">Retour</string>
+    <string name="action_open_in_maps">Ouvrir dans Maps</string>
+    <string name="detail_section_summary">Resume</string>
+    <string name="detail_section_availability">Disponibilite</string>
+    <string name="detail_section_location">Localisation</string>
+    <string name="detail_section_metadata">Metadonnees</string>
+    <string name="detail_name">Nom</string>
+    <string name="detail_state">Etat</string>
+    <string name="detail_station_id">ID station</string>
+    <string name="detail_record_id">Record ID</string>
+    <string name="detail_bikes">Velos</string>
+    <string name="detail_places">Places</string>
+    <string name="detail_electric_bikes">Velos electriques</string>
+    <string name="detail_classic_bikes">Velos classiques</string>
+    <string name="detail_commune">Commune</string>
+    <string name="detail_code_commune">Code commune</string>
+    <string name="detail_insee">INSEE</string>
+    <string name="detail_latitude">Latitude</string>
+    <string name="detail_longitude">Longitude</string>
+    <string name="detail_dataset">Dataset</string>
+    <string name="detail_ident">Ident</string>
+    <string name="detail_gid">GID</string>
+    <string name="detail_type">Type</string>
+    <string name="detail_created_at">Creation</string>
+    <string name="detail_updated_at">Maj</string>
+    <string name="detail_timestamp">Timestamp</string>
+    <string name="detail_geometry">Geometry</string>
+
+    <string name="action_locate_me">Me localiser</string>
+    <string name="map_empty_message">Aucune station a afficher sur la carte.</string>
+    <string name="map_user_location_title">Ma position</string>
+    <string name="map_station_connected">Connectee</string>
+    <string name="map_station_disconnected">Hors service</string>
+    <string name="map_marker_snippet">Velos: %1$d | Places: %2$d | %3$s</string>
+
+    <string name="error_message_format">Erreur: %1$s</string>
+    <string name="error_network">Erreur reseau</string>
+    <string name="error_dashboard">Erreur dashboard</string>
+    <string name="error_map">Erreur carte</string>
+    <string name="error_station_not_found">Station introuvable</string>
+</resources>

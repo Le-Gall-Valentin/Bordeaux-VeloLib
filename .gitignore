@@ -1,0 +1,48 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine configuration
+local.properties
+*.iml
+
+# IntelliJ / Android Studio
+.idea/*
+!.idea/codeStyles/
+!.idea/codeStyles/**
+!.idea/inspectionProfiles/
+!.idea/inspectionProfiles/**
+!.idea/runConfigurations/
+!.idea/runConfigurations/**
+!.idea/vcs.xml
+
+# Build outputs / diagnostics
+*.apk
+*.aab
+*.ap_
+*.hprof
+*.log
+hs_err_pid*
+replay_pid*
+
+# Signing keys and local secrets
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+keystore.properties
+secrets.properties
+google-services.json
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# OS files
+.DS_Store
+Thumbs.db
